@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build & cache
+.next/
+**/.next/
+out/
+
+# Environment variables (NEVER commit API keys!)
+.env
+**/.env
+.env.local
+
+# Local SQLite database & uploaded audio files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
